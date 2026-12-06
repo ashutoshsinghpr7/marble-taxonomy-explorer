@@ -1,53 +1,179 @@
 {
   "dataset": "Marble Skill Taxonomy",
   "taxonomyVersion": "v1",
-  "generatedAt": "2026-07-08T09:15:41.140Z",
+  "generatedAt": "2026-11-02T21:58:14.606Z",
   "codesOnlySources": [
     "c3-social-studies",
     "ib-pyp-pspe",
     "ngss-k5",
-    "ngss-ms"
+    "ngss-ms",
+    "the-ontario-curriculum-french-as-a-second-langua",
+    "the-ontario-curriculum-health-and-physical-educa",
+    "the-ontario-curriculum-kindergarten-2026",
+    "the-ontario-curriculum-language-2023",
+    "the-ontario-curriculum-mathematics-2020",
+    "the-ontario-curriculum-native-languages-2001",
+    "the-ontario-curriculum-science-and-technology-20",
+    "the-ontario-curriculum-social-studies-history-an",
+    "the-ontario-curriculum-the-arts-2009",
+    "ncert-fs-2025",
+    "ncert-ncfse-2023-ed2024",
+    "ncert-elementary-learning-outcomes-2017",
+    "cbse-ctai-2026"
   ],
   "counts": {
-    "topics": 1590,
+    "topics": 1810,
     "topicsBySubject": {
-      "Computing": 21,
-      "English": 286,
-      "History": 90,
-      "Learning to Learn": 18,
-      "Life Skills": 37,
-      "Mathematics": 503,
-      "Personal & Social Development": 88,
-      "Science": 547
+      "Computing": 52,
+      "English": 327,
+      "Geography": 34,
+      "History": 122,
+      "Learning to Learn": 20,
+      "Life Skills": 48,
+      "Mathematics": 514,
+      "Personal & Social Development": 121,
+      "Science": 560,
+      "Art & Design": 4,
+      "Performing Arts": 4,
+      "Français": 4
     },
-    "dependencies": 3221,
-    "curricula": 7,
-    "curriculumStandards": 3261,
-    "topicStandardLinks": 1859,
-    "clusters": 183
+    "dependencies": 3796,
+    "curricula": 21,
+    "curriculumStandards": 8721,
+    "topicStandardLinks": 12397,
+    "clusters": 177,
+    "teachingResearch": 1790,
+    "archivedTeachingResearch": 127,
+    "curriculumAlignments": 5273
   },
   "files": {
     "topics.json": {
-      "bytes": 1667462,
-      "sha256": "2d99fc3b5e57d9ddb86b6c179b58a1b0390f048d9798585fe03b13cbc183719b"
+      "bytes": 2799138,
+      "sha256": "f81676d305ecdaaff44e958747dc454c225debd431ecfd6a56c88ba0e12cf63e"
     },
     "dependencies.json": {
-      "bytes": 696944,
-      "sha256": "86a24efb44b480e5be23082b4bdea653f69f6d6fd54c5409a2f33c185be1d87f"
+      "sha256": "feadbe9b81af289b4928b4c9bcc0981ef33d0f01d85d4155bd6d86bf0bfd8771",
+      "bytes": 825848
     },
     "curriculum-standards.json": {
-      "bytes": 1621982,
-      "sha256": "33a835abaafa68ed736f2102d5502ff030d6448dc55ae45718be05a78f5fc73f"
+      "bytes": 2859477,
+      "sha256": "ddbabe92f6e476231a24161907900b5a52a1f4ced57adabe2d98f753264b772b"
     },
     "clusters.json": {
-      "bytes": 61019,
-      "sha256": "d7dd0ca7fa1e6a5f3f54eb6482f47587e8508a199340e4ff58f2284cceda5ed0"
+      "bytes": 59129,
+      "sha256": "4e112dd2fc3373666d9f33e7a0314798f282b67b650063ec5afeb69b7af5dbc3"
+    },
+    "teaching-research.json": {
+      "bytes": 30515640,
+      "sha256": "831f49099007fd63886030e10e753684d646fb290c6f5e0a99a4cdf78d60585d"
+    },
+    "archived-teaching-research.json": {
+      "bytes": 2646920,
+      "sha256": "08ca6b1951ba6e8f0edc6c3b199682028258b25329ec213a75ccb4f1a3888ea2"
+    },
+    "curriculum-alignments.json": {
+      "bytes": 1793299,
+      "sha256": "e99899b1ea79a676e49959f4cb842aa843878c75134c67033a87c2916d211d42"
     }
   },
   "excluded": [
     "embeddings",
     "child mastery beliefs (PII)",
-    "teaching research",
     "visualizations"
-  ]
+  ],
+  "teachingResearch": {
+    "schemaVersion": 2,
+    "topicFileSha256": "f81676d305ecdaaff44e958747dc454c225debd431ecfd6a56c88ba0e12cf63e",
+    "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
+    "digestContract": "authored-research-json-v1",
+    "coverage": {
+      "topicCount": 1810,
+      "withResearch": 1790,
+      "withoutResearch": 20,
+      "bySubject": {
+        "Computing": {
+          "topics": 52,
+          "withResearch": 52,
+          "withoutResearch": 0
+        },
+        "English": {
+          "topics": 327,
+          "withResearch": 325,
+          "withoutResearch": 2
+        },
+        "Geography": {
+          "topics": 34,
+          "withResearch": 34,
+          "withoutResearch": 0
+        },
+        "History": {
+          "topics": 122,
+          "withResearch": 118,
+          "withoutResearch": 4
+        },
+        "Learning to Learn": {
+          "topics": 20,
+          "withResearch": 20,
+          "withoutResearch": 0
+        },
+        "Life Skills": {
+          "topics": 48,
+          "withResearch": 48,
+          "withoutResearch": 0
+        },
+        "Mathematics": {
+          "topics": 514,
+          "withResearch": 511,
+          "withoutResearch": 3
+        },
+        "Personal & Social Development": {
+          "topics": 121,
+          "withResearch": 121,
+          "withoutResearch": 0
+        },
+        "Science": {
+          "topics": 560,
+          "withResearch": 549,
+          "withoutResearch": 11
+        },
+        "Art & Design": {
+          "topics": 4,
+          "withResearch": 4,
+          "withoutResearch": 0
+        },
+        "Performing Arts": {
+          "topics": 4,
+          "withResearch": 4,
+          "withoutResearch": 0
+        },
+        "Français": {
+          "topics": 4,
+          "withResearch": 4,
+          "withoutResearch": 0
+        }
+      },
+      "missingTopicIds": [
+        "mt_w1_advfract",
+        "mt_w1_convdec1",
+        "mt_w1_intaddsb",
+        "mt_w2_authreas",
+        "mt_w2_oralvis1",
+        "mt_w3_astrovoc",
+        "mt_w3_climmods",
+        "mt_w3_cogethol",
+        "mt_w3_dissovoc",
+        "mt_w3_elecvoc1",
+        "mt_w3_hookelaw",
+        "mt_w3_lifecycl",
+        "mt_w3_namforce",
+        "mt_w3_pangaea1",
+        "mt_w3_setiferm",
+        "mt_w3_workdone",
+        "mt_w4_egvocab2",
+        "mt_w4_histvoc1",
+        "mt_w4_pompeii1",
+        "mt_w4_romchr01"
+      ]
+    }
+  }
 }
